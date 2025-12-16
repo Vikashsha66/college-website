@@ -1,0 +1,34 @@
+{
+  "name": "college-website",
+  "version": "1.0.0",
+  "description": "University of Knowledge Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s . -p 3000",
+    "test": "echo \"No tests specified\" && exit 0",
+    "lint": "htmlhint \"**/*.html\" && stylelint \"**/*.css\"",
+    "build": "echo \"Building static site...\"",
+    "optimize-images": "echo \"Optimizing images...\"",
+    "deploy": "echo \"Deploying to production...\""
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  },
+  "devDependencies": {
+    "htmlhint": "^1.1.4",
+    "stylelint": "^15.10.3",
+    "stylelint-config-standard": "^34.0.0"
+  },
+  "keywords": [
+    "university",
+    "education",
+    "college",
+    "website"
+  ],
+  "author": "University of Knowledge",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/college-website.git"
+  }
+}
